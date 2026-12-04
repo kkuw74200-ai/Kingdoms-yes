@@ -1,0 +1,6 @@
+{
+  "name": "Medieval Kingdoms — عصر الممالك",
+  "description": "لعبة استراتيجية وتقمص أدوار ثلاثية الأبعاد في العصور الوسطى مستوحاة من Bannerlord: قُد الجيوش، تاجر، احتل القلاع، وأسس إمبراطوريتك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
